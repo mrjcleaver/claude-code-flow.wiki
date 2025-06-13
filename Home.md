@@ -1,5 +1,5 @@
-Welcome to the claude-code-flow wiki!
+Missing from README.md
 
-alias claude-flow=$PWD/claude-flow
-npm i @anthropic-ai/claude-code
-npx claude-flow init --sparc
+`alias claude-flow=$PWD/claude-flow`
+`npm i @anthropic-ai/claude-code`
+`npx claude-flow init --sparc`
